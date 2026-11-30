@@ -1,9 +1,0 @@
-{
-  "$schema": "https://avis-datalake.org",
-  "targets": [
-    {
-      "url": "https://example.com",
-      "depth": 2
-    }
-  ]
-}
