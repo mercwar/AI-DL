@@ -1,4 +1,11 @@
 # ◈ AVIS AI-DL // Recursive JSON Skeleton & Dependency Bundler
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://mercwar.github.io/Constellation/index.html">
+  <img
+    src="https://raw.githubusercontent.com/mercwar/Robo-Knight-Gallery/refs/heads/main/Version%207/image_d2a07390.png"
+    alt="Mercwar Constellation"
+    style="width: 100%; height: auto;"
+  />
+</a>
 
 **AVIS AI-DL** is a modular, zero-build web application and chronological JSON Datalake engineered for building, hydrating, and packaging structured context payloads for Large Language Models (LLMs). 
 
