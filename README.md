@@ -10,7 +10,6 @@
 
 ###### 📦 *You can paste your text/json into the editor*
 
-######
 
 - It will generate the fields for you in the node editor
 - Have your llm create the json.
@@ -19,7 +18,12 @@
 - Now your LLM or MACRO can crawl the AI-DL to search for your loadable config
 
 
-<img width="1886" height="907" alt="image" src="ssai.png" />
+
+<a target="_self" title="CLICK HERE to ENTER the AI-DL FREE!" href="https://cron-iblogger.org/AI-DL">
+<img alt="image" src="ssai.png" />
+</a>
+
+#
 
 **AVIS AI-DL** is a modular, zero-build web application and chronological JSON Datalake engineered for building, hydrating, and packaging structured context payloads for Large Language Models (LLMs). 
 
@@ -112,3 +116,10 @@ To link multiple JSON schemas or crawl definitions together inside the Datalake,
 * **[@alenaksu/json-viewer](https://github.com)** — Collapsible JSON inspection tree
 * **[JSZip](https://github.io)** — Client-side `.ZIP` context cartridge generator
 * **[Lucide Icons](https://lucide.dev)** — Lightweight vector UI icons
+
+#
+
+<p align="left">
+  <b>Mercwar AI • Constellation Gateway Uplink • Cyborg Ecosystem</b><br/>
+  <sub>Copyright © Mercwar AI. All rights reserved.</sub>
+</p>
