@@ -10,6 +10,7 @@
 
 ###### 📦 *You can paste your text/json into the editor*
 
+![ai-dl](ai-dl1.jpg)
 
 - It will generate the fields for you in the node editor
 - Have your llm create the json.
@@ -32,6 +33,8 @@ Users visually construct custom JSON skeletons (objects, nested arrays, and `$re
 ---
 
 ## ✨ Core Capabilities
+
+![ai-dl](ai-dl2.jpg)
 
 * **Chronological & Git Tree Explorer (`jsTree`)**: Browse remote repository trees (`mercwar/AI-DL`) or local `YYYY/MM/DD/HHMMSS` Datalake archives in an interactive, searchable folder hierarchy.
 * **Recursive Skeleton & Array Hydrator**: Click any JSON object `{}` or array `[]` to dynamically generate typed HTML form inputs (`string`, `number`, `boolean`, `null`, `$ref`). Nested arrays open as navigable sub-nodes with live breadcrumb path tracking.
@@ -79,6 +82,8 @@ AI-DL/
 ---
 
 ## 🔗 Dependency Linking (`$ref`) & LLM Context Cartridges
+
+![ai-dl](ai-dl3.jpg)
 
 To link multiple JSON schemas or crawl definitions together inside the Datalake, add a `$ref` key pointing to another JSON path:
 
