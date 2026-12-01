@@ -19,7 +19,7 @@
 
 
 
-<a target="_self" title="CLICK HERE to ENTER the AI-DL FREE!" href="https://cron-iblogger.org/AI-DL">
+<a target="_self" title="CLICK HERE to ENTER the AI-DL FREE!" href="https://cron.iblogger.org/AI-DL">
 <img alt="image" src="ssai.png" />
 </a>
 
