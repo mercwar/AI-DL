@@ -1,4 +1,5 @@
-# ◈ AVIS AI-DL // Recursive JSON Skeleton & Dependency Bundler
+#### 🌈 AVIS AI-DL Recursive JSON & Dependency Chat Assistant Bundler
+
 <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://mercwar.github.io/Constellation/index.html">
   <img
     src="https://raw.githubusercontent.com/mercwar/Robo-Knight-Gallery/refs/heads/main/Version%207/image_d2a07390.png"
@@ -6,6 +7,19 @@
     style="width: 100%; height: auto;"
   />
 </a>
+
+###### 📦 *You can paste your text/json into the editor*
+
+######
+
+- It will generate the fields for you in the node editor
+- Have your llm create the json.
+- Select Remote repository and Click `Push to dl`
+- Your LLM or any JSON config is now available in the AI-DL
+- Now your LLM or MACRO can crawl the AI-DL to search for your loadable config
+
+
+<img width="1886" height="907" alt="image" src="ssai.png" />
 
 **AVIS AI-DL** is a modular, zero-build web application and chronological JSON Datalake engineered for building, hydrating, and packaging structured context payloads for Large Language Models (LLMs). 
 
