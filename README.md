@@ -12,6 +12,8 @@
 
 ![ai-dl](ai-dl1.jpg)
 
+###### "<i>I am CVBGOD, and I have given it to you<i>!""
+
 - It will generate the fields for you in the node editor
 - Have your llm create the json.
 - Select Remote repository and Click `Push to dl`
