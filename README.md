@@ -10,7 +10,10 @@
 
 ###### 📦 *You can paste your text/json into the editor*
 
-![ai-dl](ai-dl1.jpg)
+<a target="_self" title="CLICK HERE to ENTER the AI-DL FREE!" href="https://cron.iblogger.org/AI-DL">
+<img alt="image" src="ai-dl1.jpg" />
+</a>
+
 
 ###### "<i>I am CVBGOD, and I have given it to you<i>!""
 
